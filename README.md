@@ -7,7 +7,7 @@
 <br />
 <br />
 
-<img src="./assets/stack.svg" width="100%" alt="Stack. Languages: Rust, Java, Kotlin, Python, C#, TypeScript, Lua, HTML, CSS. Backend: Spring, Hibernate, PostgreSQL, Redis, NGINX. Frontend: Angular, React, Next.js, Vite, Tailwind. Infrastructure: Docker, Kubernetes, OpenShift, Jenkins, Ansible, Linux, Bash, PowerShell. Tooling: Git, Grafana, Postman, Gradle, Maven, IntelliJ, VS Code, Obsidian, Godot." />
+<img src="./assets/stack.svg" width="100%" alt="Stack. Languages: Rust, Java, Kotlin, Python, C#, TypeScript, Luau. Backend: Spring, Hibernate, PostgreSQL, Redis, NGINX, Node.js, OpenAPI. Frontend: Angular, React, Next.js, Vite, Tailwind. Infrastructure: Docker, Kubernetes, OpenShift, Helm, Ansible, Jenkins, GitHub Actions, Linux, Bash, PowerShell. Tooling: Git, Postman, Grafana, Grafana Alloy, Prometheus, OpenTelemetry, Gradle, Maven, IntelliJ, VS Code, Obsidian. Game Dev: Godot, Bevy, wgpu, Unity." />
 
 <br />
 <br />
@@ -36,6 +36,7 @@
      To refresh manually, run the workflow or use Node 20+:
      GITHUB_TOKEN=<token> node scripts/activity.mjs no-felix
      node scripts/profile-views.mjs
+     node scripts/stack.mjs
      Language usage measures code size in owned public repositories, not proficiency. -->
 
 <!-- The tiny Komarev image keeps recording image requests while the visible footer
